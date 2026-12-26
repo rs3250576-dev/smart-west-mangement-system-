@@ -49,3 +49,12 @@ An Arduino Uno-based Smart Waste Management System prototype designed to monitor
 ## Documentation & Files
 - **Arduino Code:** Upload your `.ino` file to this repository.
 - **Project Report:** Upload your PDF report to this repository.
+
+Project Guide
+
+Dr. Firasat Husain
+
+
+Project Documentation
+
+The complete project report and project photographs are available in this repository.
